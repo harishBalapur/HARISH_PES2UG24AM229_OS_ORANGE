@@ -187,7 +187,7 @@ static void get_author(char *author_buf, size_t size) {
     if (env_author) {
         snprintf(author_buf, size, "%s", env_author);
     } else {
-        snprintf(author_buf, size, "TAJASWI <PES2UG24AM171@pes.edu>");
+        snprintf(author_buf, size, "HARISH <PES2UG24AM229@pes.edu>");
     }
 }
 
